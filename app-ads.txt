@@ -293,3 +293,10 @@ monetrix.ai, 10697, RESELLER
 
 # 2026-11-10 Liftoff Monetize (Vungle) publisher Noqyris, direct (Vintagia 2.8 bidding through LevelPlay)
 vungle.com, 6af3376f008cfe5bdcf10240, DIRECT, c107d686becd2d77
+
+# 2026-11-29: the two rows Unity's dashboard (cloud.unity.com → Monetization → Settings →
+# App-ads.txt) lists as missing for the organization; the full list there has 165 rows and
+# these are the only two this file lacked. The older monetrix.ai 10697 and playdigo.com 1956
+# rows stay (Unity's public ironSource Exchange page still lists both).
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
