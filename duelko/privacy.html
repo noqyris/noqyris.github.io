@@ -323,7 +323,7 @@
 
   <h3>U EU, EEA, Ujedinjenom Kraljevstvu i Švajcarskoj</h3>
   <p>Kada telefon koristi vremensku zonu jedne od tih zemalja (ili kad aplikacija zonu ne može da
-    pročita), aplikacija te pita da li prihvataš reklame prilagođene tebi; oba odgovora su
+    pročita, ili je zona UTC, UCT, Universal, Zulu, GMT, Greenwich, CET, EET, MET, WET ili neka od zona Etc/; ostale zone koje ne imenuju mesto, kao EST ili PST8PDT, računaju se kao van tih zemalja), aplikacija te pita da li prihvataš reklame prilagođene tebi; oba odgovora su
     ravnopravna. Ako dodirneš „Prihvatam“, iOS zatim prikazuje svoje pitanje o praćenju (ako mu još
     nisi odgovorio) i pokreće se Unity LevelPlay. Ako na Apple-ovom pitanju ne dozvoliš praćenje, ili ga
     kasnije isključiš u iOS podešavanjima, tvoje „Prihvatam“ i dalje važi, ali iOS aplikaciji ne daje
@@ -507,7 +507,7 @@
       ironSource Exchange). The questions come at the first launch, right after the welcome screen
       (unless the phone already knows you bought “Bez reklama”), and Unity LevelPlay does not start
       before an answer. In the EEA, the UK and Switzerland (by the phone's time zone, or when the
-      app cannot read it) the app first asks whether you accept personalised ads, two equal
+      app cannot read it or it is UTC, UCT, Universal, Zulu, GMT, Greenwich, CET, EET, MET, WET or an Etc/ zone; other zones that name no place, such as EST or PST8PDT, count as outside) the app first asks whether you accept personalised ads, two equal
       answers. After “Prihvatam” (accept) iOS asks about tracking (if you have not answered it yet)
       and the SDK starts; if you do not allow tracking there, or turn it off later in iOS Settings,
       your “Prihvatam” still stands, but iOS gives the app no advertising identifier. After “Odbijam” (decline) ads still run: the SDK starts with your refusal (GDPR
