@@ -206,8 +206,8 @@
       sama izabere, a jednom možeš da ga promeniš; svako ime prolazi proveru imena.</li>
     <li><strong>Fotografiju</strong>, ako je dodaš: telefon je iseče na mali kvadrat i pošalje u
       zatvorenu fasciklu koju vidimo samo mi; odbijenu brišemo. Kad je ručno pregledamo i odobrimo,
-      stavljamo je na javnu adresu na našem serveru: vide je drugi igrači, a otvoriti je može
-      svako: adresa nije tajna i može se saznati preko servera igre. Ukloniti je možeš kad hoćeš, u Profilu, a sklanjamo je i kad je
+      stavljamo je na javnu adresu na našem serveru. Tada je vide drugi igrači, a otvoriti je može
+      svako ko sazna tu adresu, a ona nije tajna. Ukloniti je možeš kad hoćeš, u Profilu, a sklanjamo je i kad je
       prijavi više igrača. Posle toga je igra drugim igračima više ne prikazuje, najkasnije kad
       igru potpuno zatvore i ponovo pokrenu;
       sama datoteka ostaje dostupna na svojoj adresi do našeg sledećeg pregleda fotografija, koji pokrećemo ručno.</li>
@@ -238,9 +238,8 @@
       Ime koje ti igra izabere na početku može da se pronađe čim prihvatiš uslove, kao i ime koje
       kasnije izabereš sam.</li>
     <li><strong>Da li si u igri:</strong> tvoji prijatelji vide da li si upravo u aplikaciji, da bi
-      mogli da te izazovu.
-      To vide i igrači sa kojima imaš zahtev za prijateljstvo koji još nije prihvaćen, bilo da si ga poslao ti ili oni tebi.
-      Za to server pamti kad si poslednji put bio u aplikaciji.</li>
+      mogli da te izazovu; za to server pamti kad si poslednji put bio u aplikaciji.
+      To vide i igrači sa kojima imaš zahtev za prijateljstvo koji još nije prihvaćen, bilo da si ga poslao ti ili oni tebi.</li>
     <li><strong>Tvoje poteze ne vidi niko drugi</strong> osim protivnika u meču koji igrate. Ova
       verzija ne pušta snimke tuđih partija kao protivnika.</li>
     <li><strong>Prijave i blokade se ne najavljuju.</strong> Igrač kog prijaviš ne vidi da si ga
@@ -273,8 +272,8 @@
     <span class="path">Profil → „Obriši nalog“</span> briše nalog i sve vezano za njega odmah; u
     meču protiv drugog igrača tvoja strana (potezi i rezultat) ostaje, bez imena i naloga, do
     rokova gore, da bi protivnik zadržao svoj meč. Nalog na serveru briše se samo kad je
-    aplikacija povezana sa serverom. Ako potvrda brisanja pominje samo ovaj telefon, a ne i server,
-    na serveru se ništa ne briše: zatvori igru, pokreni je ponovo dok imaš internet, pa tek onda
+    aplikacija povezana sa serverom. Pre brisanja igra pita „Da“ ili „Ne“. Ako tekst iznad te dugmadi pominje samo ovaj telefon, a ne i server,
+    dodirni „Ne“, jer se na serveru tada ništa ne bi obrisalo: potpuno zatvori igru (izbaci je iz liste otvorenih aplikacija), pokreni je ponovo dok imaš internet, pa tek onda
     obriši nalog. Ako nisi siguran da je nalog obrisan, piši nam (odeljak 11) i navedi ime koje si
     imao u igri.</p>
 </section>
@@ -286,7 +285,7 @@
     protivnicima i prijateljima.</p>
   <h3>Koji podaci</h3>
   <ul>
-    <li>Slučajni broj instalacije: nasumičan ID koji igra napravi na tvom telefonu. Nije reklamni
+    <li>Slučajni broj instalacije: nasumičan ID koji igra napravi na tvom telefonu. Nije oglasni
       identifikator, nije ID uređaja ni naloga, a igra ga ne daje našoj reklamnoj mreži (Unity
       LevelPlay).</li>
     <li>Kako igraš: početak i kraj igranja, ekrani, vrsta meča i njegov ishod, koraci prvog meča,
@@ -304,11 +303,11 @@
       upisujemo, a iz veze čuvamo samo zemlju i oznaku kad zahtev dolazi iz Apple-ove ili Google-ove
       mreže (odatle njihovi roboti proveravaju aplikacije).</li>
   </ul>
-  <p>Ne šaljemo ime, e-poštu, model telefona, reklamni identifikator ni kupovine.</p>
+  <p>Ne šaljemo ime, e-poštu, model telefona, oglasni identifikator ni kupovine.</p>
   <h3>Pravni osnov</h3>
   <ul>
     <li>U Evropskom ekonomskom prostoru (EU, Island, Lihtenštajn, Norveška), Ujedinjenom Kraljevstvu
-      i Švajcarskoj: tvoj pristanak (GDPR čl. 6(1)(a)). Igra te pita na početnom ekranu posle prvog
+      i Švajcarskoj (po vremenskoj zoni telefona, po istom pravilu kao za reklame, odeljak 7): tvoj pristanak (GDPR čl. 6(1)(a)). Igra te pita na početnom ekranu posle prvog
       završenog meča, posebno od pitanja o reklamama; do tada ništa ne šalje i ništa ne upisuje na
       telefon, a posle „Dozvoli“ pošalje i ono što se u tom pokretanju desilo pre toga (na primer tvoj
       odgovor na pitanje o reklamama).</li>
@@ -432,7 +431,7 @@
   <h2 id="obavestenja"><span class="n">9.</span>Podsetnici i linkovi</h2>
   <p>Ako dozvoliš obaveštenja, aplikacija na samom telefonu zakazuje podsetnike: za dnevnu nagradu,
     zadatke, dnevni duel, niz dana i, posle nekoliko dana bez igre, poziv na meč; najviše jedan
-    dnevno. Ne šalju se preko servera i možeš ih isključiti u Profilu, pod Podešavanja. Linkovi iz Profila
+    dnevno. Ne šalju se preko servera i možeš ih isključiti u Profilu, u Podešavanjima. Linkovi iz Profila
     (ova stranica, podrška, uslovi) otvaraju se u pregledaču.</p>
 </section>
 
@@ -531,10 +530,10 @@
       “Obriši nalog” (delete account) deletes your account, your photo and everything tied to it at
       once; in a match against another player your side (moves and result) stays, without your
       name or account, until the periods above, so that your opponent keeps the match. The account on
-      the server is deleted only when the app is connected to the server. If the confirmation
-      mentions only this phone and not the server, nothing is deleted on the server: close the
-      game, start it again while you are online, and only then delete the account. If you are not
-      sure the account was deleted, write to us and give the name you had in the game. You may ask us by e-mail for access to, correction or deletion of your data.</li>
+      the server is deleted only when the app is connected to the server. Before deleting, the game asks “Da” (yes) or “Ne” (no). If the text above those buttons
+      mentions only this phone and not the server, tap “Ne”, because nothing would be deleted on the server: fully close the
+      game (swipe it away in the app switcher), start it again while you are online, and only then delete the account. If you are not
+      sure the account was deleted, write to us and give the name you had in the game. You may ask us by e-mail for access to, correction or deletion of your data; the account is anonymous, so tell us your name and rank from Profil and when you last played, so that we can find it. You have the right to complain to your data protection authority (in Serbia: the Commissioner for Information of Public Importance and Personal Data Protection).</li>
     <li><strong>Game statistics (Noqyris).</strong> Separate from the account, the game sends us
       statistics about how it is played, so we can see where players get stuck or stop, what is too
       hard and what does not work. We (Noqyris) make them. The totals, without the install number, are read by us and by the people who work with us on the game, and we use an AI assistant for this (Anthropic, USA). Individual events of one install are seen only by us, in a per-player view; the people who work with us and the AI assistant do not get that view. We do not sell these statistics. <em>What:</em> a random install number the game creates
@@ -552,7 +551,7 @@
       offset, install day and session count; the country: Cloudflare processes your IP address to carry the request and to limit the number of requests; we do not store it, and from the connection we keep only the country and a mark when the request comes from Apple's or Google's network (their robots check apps from there). We
       do not send your name, account ID, opponents, friends, email, phone model, advertising
       identifier or purchases. <em>Legal basis:</em> in the European Economic Area (the EU, Iceland,
-      Liechtenstein, Norway), the United Kingdom and Switzerland, your consent (GDPR Art. 6(1)(a)):
+      Liechtenstein, Norway), the United Kingdom and Switzerland (by the phone's time zone, by the same rule as for ads), your consent (GDPR Art. 6(1)(a)):
       the game asks on the home screen after your first finished match, separately from the ads
       question; until then it sends nothing and writes nothing to the phone, and after “Dozvoli”
       (allow) it also sends what happened earlier in that launch (for example your answer to the
@@ -613,6 +612,8 @@
       has used the game, please write to us at support@noqyris.com and we will delete whatever we
       can find. We cannot find game statistics by email; the “Obriši nalog” (delete account) button
       in Profil on the child's phone deletes them.</li>
+    <li><strong>Changes.</strong> When new features change what this page says, we update it before
+      that version reaches you.</li>
   </ul>
 </section>
 
