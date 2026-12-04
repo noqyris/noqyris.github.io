@@ -147,8 +147,8 @@
     <li>Statistiku igre (Noqyris) šaljemo bez naloga i bez imena, pod nasumičnim brojem
       instalacije; u EU, EEA, Ujedinjenom Kraljevstvu i Švajcarskoj tek kad je dozvoliš.</li>
     <li>Ono što ne treba više brišemo sami, po rokovima iz odeljka 5. „Obriši nalog“ u Profilu
-      odmah briše nalog sa servera i ono što je na serveru samo tvoje (za to treba veza sa
-      internetom); šta ostaje i koliko dugo, piše u odeljcima 2, 5 i 6.</li>
+      odmah briše nalog sa servera i ono što je na serveru samo tvoje, kad je aplikacija povezana sa
+      serverom (odeljak 5); šta ostaje i koliko dugo, piše u odeljcima 2, 5 i 6.</li>
     <li>Reklame prikazuje Unity (Unity Ads i ironSource Exchange). U EU, EEA, Ujedinjenom
       Kraljevstvu i Švajcarskoj prvo te pitamo da li prihvataš reklame prilagođene tebi; ako
       odbiješ, reklame idu i dalje, a Unity dobija tvoje odbijanje. Drugde, i u Srbiji, pita samo
@@ -206,10 +206,10 @@
       sama izabere, a jednom možeš da ga promeniš; svako ime prolazi proveru imena.</li>
     <li><strong>Fotografiju</strong>, ako je dodaš: telefon je iseče na mali kvadrat i pošalje u
       zatvorenu fasciklu koju vidimo samo mi; odbijenu brišemo. Kad je ručno pregledamo i odobrimo,
-      stavljamo je na javnu adresu na našem serveru: vide je drugi igrači, a otvoriti je može i
-      svako ko ima tu adresu. Ukloniti je možeš kad hoćeš, u Profilu, a sklanjamo je i kad je
-      prijavi više igrača. Posle toga je igra drugim igračima više ne prikazuje, najkasnije od
-      njihovog sledećeg pokretanja igre;
+      stavljamo je na javnu adresu na našem serveru: vide je drugi igrači, a otvoriti je može
+      svako: adresa nije tajna i može se saznati preko servera igre. Ukloniti je možeš kad hoćeš, u Profilu, a sklanjamo je i kad je
+      prijavi više igrača. Posle toga je igra drugim igračima više ne prikazuje, najkasnije kad
+      igru potpuno zatvore i ponovo pokrenu;
       sama datoteka ostaje dostupna na svojoj adresi do našeg sledećeg pregleda fotografija, koji pokrećemo ručno.</li>
     <li><strong>Mečeve:</strong> koja su pitanja bila u meču, tvoje odgovore i poteze s vremenom
       kad su odigrani, i rezultat. Server svaki meč odigra ponovo iz tih poteza i upisuje svoj
@@ -268,13 +268,15 @@
   </ul>
   <p>Profil, prijatelji, blokade, izazovi, prijave fotografija, imena oduzeta prijavama i zapis o
     imenu koje je server promenio jer je bilo zauzeto traju koliko i nalog. Fotografija traje dok
-    je ne ukloniš ili dok je ne sklonimo zbog prijava;
-    njena datoteka još do našeg sledećeg pregleda fotografija.
+    je ne ukloniš, dok je ne sklonimo zbog prijava ili dok se nalog sam ne obriše posle 13 meseci;
+    njena datoteka ostaje još do našeg sledećeg pregleda fotografija.
     <span class="path">Profil → „Obriši nalog“</span> briše nalog i sve vezano za njega odmah; u
     meču protiv drugog igrača tvoja strana (potezi i rezultat) ostaje, bez imena i naloga, do
-    rokova gore, da bi protivnik zadržao svoj meč. Brisanje naloga na serveru traži vezu sa
-    internetom: bez nje nalog na serveru ostaje. Ako nisi siguran da je obrisan, piši nam
-    (odeljak 11).</p>
+    rokova gore, da bi protivnik zadržao svoj meč. Nalog na serveru briše se samo kad je
+    aplikacija povezana sa serverom. Ako potvrda brisanja pominje samo ovaj telefon, a ne i server,
+    na serveru se ništa ne briše: zatvori igru, pokreni je ponovo dok imaš internet, pa tek onda
+    obriši nalog. Ako nisi siguran da je nalog obrisan, piši nam (odeljak 11) i navedi ime koje si
+    imao u igri.</p>
 </section>
 
 <section aria-labelledby="statistika">
@@ -337,7 +339,7 @@
     <li>pojedinačni događaji i oznaka brisanja (u njoj je broj instalacije) brišu se sami posle 3
       meseca.</li>
   </ul>
-  <p>Ako je brisanje prošlo, a server statistike tada nije odgovorio, igra ponovo traži brisanje
+  <p>Ako server statistike tada ne odgovori, igra ponovo traži brisanje
     statistike pri svakom sledećem pokretanju. Pošto ne
     znamo ko si, statistiku možemo da pronađemo samo preko tog dugmeta u igri; e-poštom je ne možemo
     pronaći ni obrisati.</p>
@@ -474,7 +476,11 @@
   <ul>
     <li><strong>On your device.</strong> Your name, avatar, rank, coins, streak, missions, recently
       served questions and settings are kept on your device. Bot matches work offline; when
-      connected, a bot match goes to the server like any other.</li>
+      connected, a bot match goes to the server like any other. Deleting the app removes what is
+      on the phone, not the account on the server (see Retention). After “Obriši nalog” (delete
+      account) the phone still keeps your choices about ads and tracking, the record of purchases
+      and the app's technical records (for example the counters that schedule ads and which weekly
+      rewards were already paid).</li>
     <li><strong>Account and server.</strong> When connected, the app creates an anonymous account
       (a random id; no e-mail, password or name). On our server (Supabase, EU — Ireland — as our
       processor, which also sees IP addresses in its logs) we keep your profile (avatar, rank, RP,
@@ -483,10 +489,10 @@
       you accept the Terms — the app picks one for you and you may change it once; every name
       passes the name check), your photo if you add one (cropped on the phone and sent to a private
       folder only we see; a rejected one is deleted; once we review and approve it by hand it is
-      put at a public address on our server, where other players see it and anyone who has the
-      address can open it; you can remove it any time in Profil, and we take it down when several
+      put at a public address on our server, where other players see it and anyone can open it,
+      since the address is not secret and can be found through the game's server; you can remove it any time in Profil, and we take it down when several
       players report it; after that the game no longer shows it to other players, at the latest
-      from their next launch of the game;
+      once they fully close the game and start it again;
       the file itself stays reachable at its address until our next photo review, which we start by hand),
       every match (its questions, your answers and
       moves with their timing, the result — the server replays each match from them and records
@@ -496,7 +502,7 @@
       prevent cheating and abuse; we do not sell it or share it for advertising.</li>
     <li><strong>What other players see:</strong> your name and avatar or approved photo, rank, scores
       and leaderboard place; your friends see whether you are in the app, so they can challenge you
-      (for this the server keeps when you were last in the app).
+      (for this the server keeps the time you were last in the app).
       So do players with whom you have a friend request that is not yet accepted, whether you sent it or they did.
       Another player can find you by name to send a friend request, seeing only your name, avatar
       and rank — never your account, code or email — unless either of you blocked the other or they
@@ -514,17 +520,24 @@
       note that “Izazovi prijatelja” was tapped.</li>
     <li><strong>Retention:</strong> match moves 90 days; matches and results 13 months; weekly
       leaderboard and paid rewards 8 weeks, unpaid rewards 13 months; daily duel 35 days; reports
-      of players 12 months; reports of photos, challenges and the record of a name the server
-      changed because it was taken last as long as the account; an account unused for 13 months is
-      deleted with everything tied to it. Profil →
+      of players 12 months; an account unused for 13 months is
+      deleted with everything tied to it. As long as the account lasts we keep your profile,
+      friends, blocks, challenges, reports of photos, names taken away after reports and the
+      record of a name the server changed because it was taken. A photo lasts until you remove
+      it, until we take it down after reports or until the account is deleted after 13 months
+      without use;
+      after that its file stays until our next photo review.
+      Profil →
       “Obriši nalog” (delete account) deletes your account, your photo and everything tied to it at
       once; in a match against another player your side (moves and result) stays, without your
-      name or account, until the periods above, so that your opponent keeps the match. Deleting
-      the account on the server needs an internet connection: without one the server account
-      stays. If you are not sure it was deleted, write to us. You may ask us by e-mail for access to, correction or deletion of your data.</li>
+      name or account, until the periods above, so that your opponent keeps the match. The account on
+      the server is deleted only when the app is connected to the server. If the confirmation
+      mentions only this phone and not the server, nothing is deleted on the server: close the
+      game, start it again while you are online, and only then delete the account. If you are not
+      sure the account was deleted, write to us and give the name you had in the game. You may ask us by e-mail for access to, correction or deletion of your data.</li>
     <li><strong>Game statistics (Noqyris).</strong> Separate from the account, the game sends us
       statistics about how it is played, so we can see where players get stuck or stop, what is too
-      hard and what does not work. We (Noqyris) make them. The totals, without the install number, are read by us and by the people who work with us on the game, and we use an AI assistant for this (Anthropic, USA). We do not sell these statistics. <em>What:</em> a random install number the game creates
+      hard and what does not work. We (Noqyris) make them. The totals, without the install number, are read by us and by the people who work with us on the game, and we use an AI assistant for this (Anthropic, USA). Individual events of one install are seen only by us, in a per-player view; the people who work with us and the AI assistant do not get that view. We do not sell these statistics. <em>What:</em> a random install number the game creates
       on your phone (not the advertising identifier, not a device or account ID; the game does not
       give it to Unity LevelPlay); how you play (start and end of play, screens, the kind of
       match and its outcome, the first match's steps, your streak of days, offers to buy in the
@@ -536,7 +549,7 @@
       was asked, where, and the answer standing after it (accepted, declined, closed or left
       unanswered, or that the phone does not allow the question), and your “Dozvoli” (allow)
       to the statistics question; game version and build number, platform, language, time-zone
-      offset, install day and session count; the country, derived by Cloudflare from your IP address, which we do not store. We
+      offset, install day and session count; the country: Cloudflare processes your IP address to carry the request and to limit the number of requests; we do not store it, and from the connection we keep only the country and a mark when the request comes from Apple's or Google's network (their robots check apps from there). We
       do not send your name, account ID, opponents, friends, email, phone model, advertising
       identifier or purchases. <em>Legal basis:</em> in the European Economic Area (the EU, Iceland,
       Liechtenstein, Norway), the United Kingdom and Switzerland, your consent (GDPR Art. 6(1)(a)):
@@ -558,8 +571,8 @@
       longer shown in the per-player view; the daily totals of the last 8 days are recalculated
       without it within one day; older daily totals still include it only as part of a total,
       without the install number; individual events and the deletion mark are deleted
-      automatically after 3 months. If the deletion went through but the statistics server did
-      not answer, the game asks again at every later start. Because we do not know who you are, we can find your statistics only through that
+      automatically after 3 months. If the statistics server does not answer then,
+      the game asks again at every later start. Because we do not know who you are, we can find your statistics only through that
       button; we cannot find or delete them by email. If you are under 16 (15 in Serbia): where
       the game asks about statistics, allow them only with a parent's consent; where it does not
       ask, a parent can turn them off in Profil → Podešavanja → “Statistika igre”.</li>
