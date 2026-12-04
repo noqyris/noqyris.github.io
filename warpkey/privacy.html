@@ -26,7 +26,7 @@
   <div class="wrap">
     <a class="home" href="./index.html">← Warpkey</a>
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 3, 2026. Applies to Warpkey version 1.0 and later.</p>
+    <p class="date">Last updated: December 4, 2026. Applies to Warpkey version 1.0 and later.</p>
 
     <h2>Overview</h2>
     <p>Warpkey is a single-player puzzle game by Noqyris (Djordje Subotic): walk through a portal, take the
@@ -41,12 +41,13 @@
     which numbers every step of a level, and Skip this level, which opens the next level and leaves this one
     to finish later), and an occasional full-screen ad when you leave a level (to the next level, to start it
     again, or back to the list of levels). A full-screen ad never appears while you play a level and is never
-    shown when the app opens or closes. It is shown not before you have finished four levels, not in the
+    shown when the app opens or closes. It is shown not before you have finished or skipped four levels, not in the
     first two minutes of a session, after every third time you leave a level at the earliest, and never
     within 90 seconds of another ad, and a short notice, "A short break", comes before it. A video plays only
     when you tap to watch it. There is no banner.</p>
     <p>These ads are provided by Unity LevelPlay, an ad mediation service run by Unity Technologies, with ads
-    from Unity Ads and ironSource Exchange (both Unity Technologies). The ad software is part of the app, but
+    from Unity Ads and ironSource Exchange (both Unity Technologies). The ad software also includes Unity's Ad
+    Quality, a Unity tool for monitoring the ads that are shown. The ad software is part of the app, but
     it sends data directly to Unity, not to us, and Unity handles that data under its own privacy policy.</p>
 
     <h2>What Unity and its ad partners may collect</h2>
@@ -140,17 +141,21 @@
     <p>The game sends us statistics about how it is played, so we can see where players get stuck or stop, what
     is too hard and what does not work. We (Noqyris) make these statistics. The totals, without the install
     number, are read by us and by the people who work with us on the game, and we use an AI assistant for this
-    (Anthropic, USA). These statistics are not used for advertising and we do not sell them.</p>
+    (Anthropic, USA). Only we (Noqyris) can also see the events of a single install, under its random install
+    number, on our own analytics page. These statistics are not used for advertising and we do not sell them.</p>
     <p>What data:</p>
     <ul>
       <li>A random install number: a random ID the game creates on your phone. It is not the advertising
       identifier, not a device ID, and it is never given to anyone, including our ad network (Unity
       LevelPlay).</li>
-      <li>How you play: start and end of play, screens, levels and attempts and how long they take, the gems
-      taken in a level, ad offers and ad views with revenue per view, your answers to the game's ad question
-      and to iOS's tracking request, your daily gift streak (the number of days), errors in the game and
-      loading time.</li>
-      <li>Game version, platform (iOS), language and time-zone offset.</li>
+      <li>How you play: start and end of play (with the screen and level where your previous session ended, how
+      long it lasted and whether it ended right after an ad), screens, levels and attempts and how long they
+      take, the gems taken in a level, ad offers, whether an ad loaded and whether it could be shown, each ad
+      shown with its ad network, ad unit and revenue, that a watched video gave its reward, your answers to the
+      game's ad question, to its Personalised ads switch and to iOS's tracking request, your "Allow" for these
+      statistics, your daily gift streak (the number of days), errors in the game and loading time.</li>
+      <li>Game version and build number, platform (iOS), language, time-zone offset, and the day the install
+      number was created.</li>
       <li>Country: Cloudflare processes your IP address to deliver requests and limit their number; we do not
       store it and keep only the country derived from it.</li>
     </ul>
@@ -160,7 +165,9 @@
       <li>In the EU, EEA, United Kingdom and Switzerland (by the same time-zone rule as the ads question above):
       your consent (GDPR and UK GDPR Art. 6(1)(a); Swiss Federal Act on Data Protection). The game asks you on
       the map after the first launch's questions, before anything is sent; until you choose "Allow" it sends
-      nothing and stores nothing for the statistics except your answer.</li>
+      nothing and stores nothing for the statistics except your answer. What happens in the game before you
+      answer (for a new player, the first level too) is held only while the game is open and is not saved:
+      "Allow" sends it, and "Don't allow" or closing the game drops it.</li>
       <li>In other countries: our legitimate interest in improving the game, and you can turn statistics off at
       any time.</li>
     </ul>
@@ -191,15 +198,17 @@
     </ul>
     <p>If your phone is offline, the game asks again at every later start. Because we do not know who you are,
     we can find your statistics only through that button in the game; we cannot find or delete them by email.
-    Your game progress stays. If you are under 16 (15 in Serbia), turn statistics on only with a parent's
-    consent.</p>
+    Your game progress stays. In the EU, EEA, United Kingdom and Switzerland, if you are under 16, choose
+    "Allow" only with a parent's consent. Elsewhere statistics are on until they are turned off, and a parent
+    can turn them off or delete them in the game's Settings.</p>
 
     <h2>Purchases</h2>
     <p>This version of the game has no in-app purchases and no way to pay inside it. The game sells no
     currency.</p>
 
     <h2>Data stored on your device</h2>
-    <p>The game saves the following only on your device, in the app's own storage:</p>
+    <p>The game saves the following on your device, in the app's own storage (if you back up your device to
+    iCloud or a computer, iOS includes it in that backup):</p>
     <ul>
       <li>Your progress: which levels you have finished, the fewest portal trips each one took, the gems you
       took, which levels you skipped to finish later, the robot look you wear, and your daily gift and its
@@ -207,18 +216,26 @@
       <li>Your settings, such as music and sound.</li>
       <li>Your answer to the game's ad question, where it is asked, the Personalised ads switch, and that you
       accepted the welcome. Your answer to iOS's tracking question is kept by iOS, not by the game.</li>
-      <li>For the game statistics: your answer to their question and, while they are on, the random install
-      number, the statistics waiting to be sent and how many times you have tried each level.</li>
+      <li>For the game statistics: your answer to their question; once statistics have run on this phone, the
+      random install number, the day it was created and counts of its sessions and events, which stay when you
+      turn statistics off (so that "Delete my data" can still ask our server to delete what was sent) and are
+      removed by "Delete my data" (the install number once our server confirms the deletion) or with the app;
+      and, while statistics are on, the statistics waiting to be sent, your latest session's screen, level and
+      times, and how many times you have tried each level.</li>
     </ul>
     <p>None of it is sent to us, except the game statistics described above, and all of it is removed if you
     delete the app. The counters that space out ads (when the last full-screen ad was shown, how many times you
-    have left a level) are kept only while the game is open and are not saved. The game sends no
-    notifications.</p>
+    have left a level) are kept only while the game is open and are not saved. Once ads may run, the ad
+    software may also keep data of its own in the app's storage (for example the privacy choices the game
+    passed to it); it is removed if you delete the app. The game sends no notifications.</p>
 
     <h2>Network</h2>
-    <p>The game itself plays fully offline. It uses the network only to load ads (after an answer above, where
-    one is needed), to open the pages you choose to open (such as the Terms of Use and this policy), and to
-    send the game statistics described above. Without a connection the statistics wait on your phone, and
+    <p>The game itself plays fully offline. It uses the network only for ads (the ad software loads them and
+    reports on them to Unity, after an answer above, where one is needed), to open the pages you
+    choose to open (such as the Terms of Use and this policy), and for the game statistics described above
+    (sending them, and a deletion request if you ask for one). Share on a finished level opens your phone's own
+    share sheet with a short text about that level (its number and name, your gems and portal trips) and the
+    game's App Store link; it goes only where you send it, and nothing about it is sent to us. Without a connection the statistics wait on your phone, and
     nothing in the game changes.</p>
 
     <h2>Children</h2>
@@ -233,7 +250,8 @@
 
     <h2>Contact</h2>
     <p>If you have questions about this privacy policy, contact us at
-    <a href="mailto:support@noqyris.com">support@noqyris.com</a>.</p>
+    <a href="mailto:support@noqyris.com">support@noqyris.com</a>. If you write to us (also through Report an
+    ad), we receive your email address and what you write, and use them to answer you.</p>
 
     <footer>
       <p>The <a href="./terms.html">Terms of Use</a> are the rules for playing the game.</p>
