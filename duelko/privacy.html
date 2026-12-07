@@ -129,7 +129,7 @@
 <header>
   <p class="brand">DUELKO</p>
   <h1>Politika privatnosti</h1>
-  <p class="meta">Poslednja izmena: <time datetime="2026-11-25">25. novembra 2026.</time></p>
+  <p class="meta">Poslednja izmena: <time datetime="2026-12-04">4. decembra 2026.</time></p>
   <p class="lead">Ova stranica objašnjava koje podatke aplikacija DUELKO obrađuje, ko ih dobija i kako
     to kontrolišeš. Opisujemo ono što ova verzija aplikacije zaista radi. <a href="#en">English below.</a></p>
 </header>
@@ -139,14 +139,16 @@
   <ul>
     <li>Nema imejla, lozinke ni broja telefona. Igra protiv bota radi i bez interneta, a napredak i
       podešavanja čuvaju se na telefonu.</li>
-    <li>Za igru protiv drugih igrača, prijatelje, rang-liste i dnevni duel aplikacija koristi
-      anonimni nalog na našem serveru (Supabase, u EU). Drugi igrači vide tvoje ime, avatar ili
+    <li>Kad ima vezu, aplikacija sama pravi anonimni nalog na našem serveru (Supabase, u EU), već
+      pri prvom pokretanju; uz njega su tvoji mečevi (i protiv bota), prijatelji, rang-liste i
+      dnevni duel. Drugi igrači vide tvoje ime, avatar ili
       fotografiju, rang i rezultate — ime tek kad prihvatiš Uslove korišćenja, a fotografiju tek
       kad je mi pregledamo.</li>
     <li>Statistiku igre (Noqyris) šaljemo bez naloga i bez imena, pod nasumičnim brojem
       instalacije; u EU, EEA, Ujedinjenom Kraljevstvu i Švajcarskoj tek kad je dozvoliš.</li>
     <li>Ono što ne treba više brišemo sami, po rokovima iz odeljka 5. „Obriši nalog“ u Profilu
-      briše sve odmah.</li>
+      odmah briše nalog sa servera i ono što je na serveru samo tvoje, kad je aplikacija povezana sa
+      serverom (odeljak 5); šta ostaje i koliko dugo, piše u odeljcima 2, 5 i 6.</li>
     <li>Reklame prikazuje Unity (Unity Ads i ironSource Exchange). U EU, EEA, Ujedinjenom
       Kraljevstvu i Švajcarskoj prvo te pitamo da li prihvataš reklame prilagođene tebi; ako
       odbiješ, reklame idu i dalje, a Unity dobija tvoje odbijanje. Drugde, i u Srbiji, pita samo
@@ -184,10 +186,13 @@
   <h2 id="telefon"><span class="n">2.</span>Na telefonu</h2>
   <p>Ime i avatar, rang, žetoni, niz dana, dnevni zadaci, rezultat dnevnog duela, pitanja koja si
     nedavno dobio (da se ne ponavljaju) i podešavanja čuvaju se u memoriji aplikacije na tvom
-    uređaju. Igra protiv bota radi i bez interneta; kad ima veze, i meč protiv bota ide na server
+    uređaju. Igra protiv bota radi i bez interneta; kad ima vezu, i meč protiv bota ide na server
     kao svaki drugi (odeljak 3). Statistika igre je opisana posebno, u odeljku 6.</p>
-  <p>Ako obrišeš aplikaciju ili u Profilu izabereš „Obriši nalog“, ti podaci se brišu i ne mogu
-    da se vrate.</p>
+  <p>Kad obrišeš aplikaciju, ti podaci se brišu sa telefona i ne mogu da se vrate; nalog na
+    serveru time se ne briše (odeljak 5). Kad u Profilu obrišeš nalog („Obriši nalog“), brišu se i
+    sa telefona; na telefonu tada ostaju tvoji izbori o reklamama i praćenju, zapis o kupovinama i
+    tehnički zapisi aplikacije (na primer brojači za raspored reklama i koje su ti nedeljne
+    nagrade već isplaćene).</p>
 </section>
 
 <section aria-labelledby="server">
@@ -195,12 +200,17 @@
   <p>Kad aplikacija ima vezu, pravi <strong>anonimni nalog</strong>: nasumični identifikator, bez
     imejla, lozinke i imena. Za njega na našem serveru čuvamo:</p>
   <ul>
-    <li><strong>Profil:</strong> avatar, rang, RP, žetone (i ulog za meč koji je u toku), niz i
-      broj pobeda i poraza; ime tek kad prihvatiš Uslove korišćenja. Ime ti aplikacija na početku
+    <li><strong>Profil:</strong> avatar, rang, RP, žetone, niz, broj pobeda i poraza, kad si
+      poslednji put bio u aplikaciji, oznake moderacije (npr. zabranu igre protiv drugih) i broj
+      promena imena; ime tek kad prihvatiš Uslove korišćenja. Ime ti aplikacija na početku
       sama izabere, a jednom možeš da ga promeniš; svako ime prolazi proveru imena.</li>
     <li><strong>Fotografiju</strong>, ako je dodaš: telefon je iseče na mali kvadrat i pošalje u
-      zatvorenu fasciklu koju vidimo samo mi. Drugi igrači je vide tek kad je ručno pregledamo i
-      odobrimo; odbijenu brišemo. Ukloniti je možeš kad hoćeš, u Profilu.</li>
+      zatvorenu fasciklu koju vidimo samo mi; odbijenu brišemo. Kad je ručno pregledamo i odobrimo,
+      stavljamo je na javnu adresu na našem serveru. Tada je vide drugi igrači, a pošto adresa nije tajna, može da je otvori
+      i svako ko je sazna. Ukloniti je možeš kad hoćeš, u Profilu, a sklanjamo je i kad je
+      prijavi više igrača. Posle toga je igra drugim igračima više ne prikazuje, najkasnije kad
+      igru potpuno zatvore i ponovo pokrenu;
+      sama datoteka ostaje dostupna na svojoj adresi do našeg sledećeg pregleda fotografija, koji pokrećemo ručno, a kopija koju je mreža za isporuku sadržaja već zapamtila može se na istoj adresi videti i posle toga još neko vreme.</li>
     <li><strong>Mečeve:</strong> koja su pitanja bila u meču, tvoje odgovore i poteze s vremenom
       kad su odigrani, i rezultat. Server svaki meč odigra ponovo iz tih poteza i upisuje svoj
       rezultat, ne onaj koji telefon prijavi — zato ih šaljemo.</li>
@@ -224,14 +234,24 @@
       prihvatiš uslove.</li>
     <li><strong>Pretraga po imenu:</strong> drugi igrač može da te pronađe po imenu da bi ti poslao
       zahtev za prijateljstvo. Vidi samo ime, avatar i rang — nikad tvoj nalog, kod ili mejl. Ne
-      pronalaze te igrači koje si blokirao, oni koji su blokirali tebe ni oni koji su te prijavili,
-      a dok nosiš početno ime „Igrač“ ne pronalazi te niko.</li>
+      pronalaze te igrači koje si blokirao, oni koji su blokirali tebe ni oni koji su te prijavili.
+      Ime koje ti igra izabere na početku može da se pronađe čim prihvatiš uslove, kao i ime koje
+      kasnije izabereš sam.</li>
     <li><strong>Da li si u igri:</strong> tvoji prijatelji vide da li si upravo u aplikaciji, da bi
-      mogli da te izazovu.</li>
+      mogli da te izazovu; za to server pamti kad si poslednji put bio u aplikaciji.
+      To vide i igrači sa kojima imaš zahtev za prijateljstvo koji još nije prihvaćen, bilo da si ga poslao ti ili oni tebi.</li>
     <li><strong>Tvoje poteze ne vidi niko drugi</strong> osim protivnika u meču koji igrate. Ova
       verzija ne pušta snimke tuđih partija kao protivnika.</li>
     <li><strong>Prijave i blokade se ne najavljuju.</strong> Igrač kog prijaviš ne vidi da si ga
       prijavio, a onaj kog blokiraš ne dobija obaveštenje.</li>
+    <li><strong>Deljenje van igre:</strong> posle meča dugme „Izazovi prijatelja“ pravi sliku i
+      poruku sa rezultatom, tvojim imenom i imenom protivnika i otvara iOS meni za deljenje; šalješ
+      ih ti, kome izabereš. Isto može da uradi i tvoj protivnik, pa tvoje ime i rezultat tog meča
+      mogu da odu van igre. Ako sliku iz tog menija sačuvaš, iOS te pita da li aplikacija sme da
+      dodaje slike u Fotografije; ta dozvola je samo za dodavanje i ne daje joj pristup tvojim
+      fotografijama. Pozivnica prijatelju sadrži tvoj kod za dodavanje, a pozivnica u sobu tvoje
+      ime i kod sobe; i njih šalješ ti. Nama od svega toga stiže samo podatak u statistici igre
+      (odeljak 6) da je „Izazovi prijatelja“ dodirnuto.</li>
   </ul>
 </section>
 
@@ -242,42 +262,52 @@
     <li>potezi meča: 90 dana; sam meč i rezultat: 13 meseci;</li>
     <li>nedeljna rang-lista i isplaćene nagrade: 8 nedelja; neisplaćene nagrade: 13 meseci;</li>
     <li>dnevni duel: 35 dana;</li>
-    <li>prijave: 12 meseci;</li>
+    <li>prijave igrača: 12 meseci;</li>
     <li>nalog koji niko nije koristio 13 meseci, sa svim što je vezano za njega.</li>
   </ul>
-  <p>Profil, fotografija, prijatelji, blokade i imena oduzeta prijavama traju koliko i nalog (ili
-    dok fotografiju ne ukloniš).
-    <span class="path">Profil → „Obriši nalog“</span> briše nalog i sve vezano za njega odmah; u
-    meču protiv drugog igrača tvoja strana ostaje bez imena, a protivnik zadržava svoj rezultat.</p>
+  <p>Profil, prijatelji, blokade, izazovi, prijave fotografija, imena oduzeta prijavama i zapis o
+    imenu koje je server promenio jer je bilo zauzeto traju koliko i nalog. Fotografija traje dok
+    je ne ukloniš, dok je ne sklonimo zbog prijava ili kršenja pravila, ili dok se nalog sam ne obriše posle 13 meseci;
+    njena datoteka ostaje još do našeg sledećeg pregleda fotografija (kopija koju je mreža za isporuku sadržaja već zapamtila može se na istoj adresi videti i posle toga još neko vreme).
+    <span class="path">Profil → „Obriši nalog“</span> briše nalog i sve vezano za njega odmah (kopija fotografije koju je mreža za isporuku sadržaja već zapamtila može se na istoj adresi videti još neko vreme); u
+    meču protiv drugog igrača tvoja strana (potezi i rezultat) ostaje, bez imena i naloga, do
+    rokova gore, da bi protivnik zadržao svoj meč. Nalog na serveru briše se samo kad je
+    aplikacija povezana sa serverom. Pre brisanja igra pita „Da“ ili „Ne“. Ako tekst iznad te dugmadi pominje samo ovaj telefon, a ne i server,
+    dodirni „Ne“, jer se na serveru tada ništa ne bi obrisalo: potpuno zatvori igru (izbaci je iz liste otvorenih aplikacija), pokreni je ponovo dok imaš internet, pa tek onda
+    obriši nalog. Ako nisi siguran da je nalog obrisan, piši nam na <a href="mailto:support@noqyris.com">support@noqyris.com</a> i navedi ime koje si
+    imao u igri.</p>
 </section>
 
 <section aria-labelledby="statistika">
   <h2 id="statistika"><span class="n">6.</span>Statistika igre (Noqyris)</h2>
   <p>Igra nam šalje statistiku o tome kako se igra, da bismo videli gde igrači zapnu ili odustanu,
-    šta je preteško i šta ne radi. Statistiku pravimo mi (Noqyris). Zbirove, bez broja instalacije, čitamo mi i ljudi koji sa nama rade na igri, i pri tome koristimo AI asistenta (Anthropic, SAD). Statistiku ne prodajemo. Odvojena je od naloga iz odeljka 3: ne nosi ni ID naloga, ni ime, ni podatke o
+    šta je preteško i šta ne radi. Statistiku pravimo mi (Noqyris). Zbirove, bez broja instalacije, čitamo mi i ljudi koji sa nama rade na igri, i pri tome koristimo AI asistenta (Anthropic, SAD). Pojedinačne događaje jedne instalacije gledamo samo mi, u pregledu po igraču; ljudi koji sa nama rade i AI asistent taj pregled ne dobijaju. Statistiku ne prodajemo. Odvojena je od naloga iz odeljka 3: ne nosi ni ID naloga, ni ime, ni podatke o
     protivnicima i prijateljima.</p>
   <h3>Koji podaci</h3>
   <ul>
-    <li>Slučajni broj instalacije: nasumičan ID koji igra napravi na tvom telefonu. Nije reklamni
+    <li>Slučajni broj instalacije: nasumičan ID koji igra napravi na tvom telefonu. Nije oglasni
       identifikator, nije ID uređaja ni naloga, a igra ga ne daje našoj reklamnoj mreži (Unity
       LevelPlay).</li>
     <li>Kako igraš: početak i kraj igranja, ekrani, vrsta meča i njegov ishod, koraci prvog meča,
       niz dana, ponude za kupovinu u Prodavnici i posle pauze za reklamu (prikazane, dodirnute ili
       zatvorene; nikad da li je nešto kupljeno), naše kartice drugih Noqyris igara (prikazane, dodirnute), zakazani podsetnici i da
-      li je podsetnik otvorio igru, prelazak u viši rang i pretraga koja nije našla protivnika,
+      li je podsetnik otvorio igru, prelazak u viši rang, pretraga koja nije našla protivnika i dodir
+      na „Izazovi prijatelja“ (bez teksta i bez primaoca),
       ponude i prikazi reklama sa zaradom po prikazu, greške u igri i vreme učitavanja.</li>
     <li>Pitanja o reklamama, o praćenju i o obaveštenjima: da je pitanje postavljeno, gde, i odgovor
       koji posle njega važi (prihvaćeno, odbijeno, zatvoreno ili ostavljeno bez odgovora, ili da
       telefon pitanje ne dozvoljava), i tvoje „Dozvoli“ na pitanje o statistici.</li>
-    <li>Verzija igre, platforma, verzija sistema, jezik i razlika vremenske zone.</li>
+    <li>Verzija igre i broj izdanja (build), platforma, jezik, razlika vremenske zone, dan
+      instalacije i redni broj igranja.</li>
     <li>Zemlja: Cloudflare obrađuje IP adresu radi prenosa i ograničenja broja zahteva; mi je ne
-      upisujemo i iz nje čuvamo samo zemlju.</li>
+      upisujemo, a iz veze čuvamo samo zemlju i oznaku kad zahtev dolazi iz Apple-ove ili Google-ove
+      mreže (odatle njihovi roboti proveravaju aplikacije).</li>
   </ul>
-  <p>Ne šaljemo ime, e-poštu, model telefona, reklamni identifikator ni kupovine.</p>
+  <p>Ne šaljemo ime, e-poštu, model telefona, oglasni identifikator ni kupovine.</p>
   <h3>Pravni osnov</h3>
   <ul>
     <li>U Evropskom ekonomskom prostoru (EU, Island, Lihtenštajn, Norveška), Ujedinjenom Kraljevstvu
-      i Švajcarskoj: tvoj pristanak (GDPR čl. 6(1)(a)). Igra te pita na početnom ekranu posle prvog
+      i Švajcarskoj (po vremenskoj zoni telefona, po istom pravilu kao za reklame, odeljak 7): tvoj pristanak (GDPR čl. 6(1)(a)). Igra te pita na početnom ekranu posle prvog
       završenog meča, posebno od pitanja o reklamama; do tada ništa ne šalje i ništa ne upisuje na
       telefon, a posle „Dozvoli“ pošalje i ono što se u tom pokretanju desilo pre toga (na primer tvoj
       odgovor na pitanje o reklamama).</li>
@@ -308,10 +338,13 @@
     <li>pojedinačni događaji i oznaka brisanja (u njoj je broj instalacije) brišu se sami posle 3
       meseca.</li>
   </ul>
-  <p>Ako telefon nije na mreži, igra ponovo traži brisanje pri svakom sledećem pokretanju. Pošto ne
+  <p>Ako server statistike tada ne odgovori, igra ponovo traži brisanje
+    statistike pri svakom sledećem pokretanju. Pošto ne
     znamo ko si, statistiku možemo da pronađemo samo preko tog dugmeta u igri; e-poštom je ne možemo
     pronaći ni obrisati.</p>
-  <p>Ako imaš manje od 16 godina (u Srbiji 15), statistiku uključi samo uz saglasnost roditelja.</p>
+  <p>Ako imaš manje od 16 godina (u Srbiji 15): tamo gde igra pita za statistiku, dozvoli je samo
+    uz saglasnost roditelja; tamo gde ne pita, roditelj može da je isključi u
+    <span class="path">Profil → Podešavanja</span>, prekidačem „Statistika igre“.</p>
 </section>
 
 <section aria-labelledby="reklame">
@@ -358,7 +391,8 @@
 
   <h3>Šta Unity dobija kada se pokrene</h3>
   <p>Prema Unity-jevim objavama: podatke o uređaju i aplikaciji (model, jezik, vrsta veze, IP
-    adresa, približna lokacija na nivou države), podatke o reklamama koje vidiš i dodirneš, podatke
+    adresa, približna lokacija na nivou države i identifikator uređaja koji iOS daje aplikacijama
+    istog izdavača i bez dozvole za praćenje, IDFV), podatke o reklamama koje vidiš i dodirneš, podatke
     o performansama i dijagnostici, i oglasni identifikator (IDFA) — samo ako dozvoliš praćenje.
     Igra mu prosleđuje tvoj izbor o saglasnosti kad ga ima (odgovor na naše pitanje i prekidač),
     oznaku „ne prodaj i ne deli moje podatke“ kad važi i oznaku da aplikacija nije namenjena
@@ -395,8 +429,9 @@
 
 <section aria-labelledby="obavestenja">
   <h2 id="obavestenja"><span class="n">9.</span>Podsetnici i linkovi</h2>
-  <p>Ako dozvoliš obaveštenja, aplikacija na samom telefonu zakazuje podsetnike (za dnevni duel i za
-    niz dana). Ne šalju se preko servera i možeš ih isključiti u Profilu, pod Podešavanja. Linkovi iz Profila
+  <p>Ako dozvoliš obaveštenja, aplikacija na samom telefonu zakazuje podsetnike: za dnevnu nagradu,
+    zadatke, dnevni duel, niz dana i, posle nekoliko dana bez igre, poziv na meč; najviše jedan
+    dnevno. Ne šalju se preko servera i možeš ih isključiti u Profilu, u Podešavanjima. Linkovi iz Profila
     (ova stranica, podrška, uslovi) otvaraju se u pregledaču.</p>
 </section>
 
@@ -413,8 +448,9 @@
 
 <section aria-labelledby="prava">
   <h2 id="prava"><span class="n">11.</span>Tvoja prava</h2>
-  <p>Nalog sa svim podacima brišeš sam, odmah, u <span class="path">Profil → „Obriši nalog“</span>.
-    Uvid u podatke ili njihovu ispravku traži imejlom na adresu iz odeljka 1; pošto je nalog
+  <p>Nalog brišeš sam, odmah, u <span class="path">Profil → „Obriši nalog“</span> (šta pri tome
+    ostaje, piše u odeljcima 5 i 6).
+    Uvid u podatke, njihovu ispravku ili brisanje traži imejlom na adresu iz odeljka 1; pošto je nalog
     anoniman, napiši nam ime i rang iz Profila i kad si poslednji put igrao, da bismo ga našli. Za podatke
     koje obrađuje Unity obrati se Unity-ju preko njihove stranice o privatnosti; saglasnost
     povlačiš u Profilu, a praćenje u iOS podešavanjima. Imaš pravo da se žališ nadležnom organu za
@@ -435,52 +471,87 @@
   <h2 id="en-title">English</h2>
   <p><strong>DUELKO</strong> is developed by <strong>Noqyris</strong>. Contact:
     <a href="mailto:support@noqyris.com">support@noqyris.com</a>.</p>
+  <p class="meta">Last updated: <time datetime="2026-12-04">4 December 2026</time>.</p>
   <ul>
     <li><strong>On your device.</strong> Your name, avatar, rank, coins, streak, missions, recently
       served questions and settings are kept on your device. Bot matches work offline; when
-      connected, a bot match goes to the server like any other.</li>
+      connected, a bot match goes to the server like any other. Deleting the app removes what is
+      on the phone, not the account on the server (see Retention). After “Obriši nalog” (delete
+      account) the phone still keeps your choices about ads and tracking, the record of purchases
+      and the app's technical records (for example the counters that schedule ads and which weekly
+      rewards were already paid).</li>
     <li><strong>Account and server.</strong> When connected, the app creates an anonymous account
       (a random id; no e-mail, password or name). On our server (Supabase, EU — Ireland — as our
       processor, which also sees IP addresses in its logs) we keep your profile (avatar, rank, RP,
-      coins and the stake of a match in progress, streak, win/loss counts, and your name only once
+      coins, streak, win/loss counts, when you were last in the app, moderation marks such as a
+      ban, how many times your name changed, and your name only once
       you accept the Terms — the app picks one for you and you may change it once; every name
       passes the name check), your photo if you add one (cropped on the phone and sent to a private
-      folder only we see; others see it only after we review and approve it by hand; a rejected
-      one is deleted; you can remove it any time), every match (its questions, your answers and
+      folder only we see; a rejected one is deleted; once we review and approve it by hand it is
+      put at a public address on our server, where other players see it and anyone can open it,
+      since the address is not secret and can be found through the game's server; you can remove it any time in Profil, and we take it down when several
+      players report it; after that the game no longer shows it to other players, at the latest
+      once they fully close the game and start it again;
+      the file itself stays reachable at its address until our next photo review, which we start by hand, and a copy the content delivery network has already cached may still be reachable there for a while after that),
+      every match (its questions, your answers and
       moves with their timing, the result — the server replays each match from them and records
       its own result), leaderboards, friends and your friend code, challenges, rewards owed to you,
       and the reports and blocks you make or that concern you. In a live match your moves reach
       the other player through the server. We use this only to run the game, verify scores and
       prevent cheating and abuse; we do not sell it or share it for advertising.</li>
     <li><strong>What other players see:</strong> your name and avatar or approved photo, rank, scores
-      and leaderboard place; your friends see whether you are in the app, so they can challenge you.
+      and leaderboard place; your friends see whether you are in the app, so they can challenge you
+      (for this the server keeps the time you were last in the app).
+      So do players with whom you have a friend request that is not yet accepted, whether you sent it or they did.
       Another player can find you by name to send a friend request, seeing only your name, avatar
       and rank — never your account, code or email — unless either of you blocked the other or they
-      reported you; while you carry the starting name "Igrač", nobody finds you.
+      reported you; the name the game picks for you at the start can be found as soon as you
+      accept the terms, like a name you choose yourself later.
       Nobody but your opponent in that match sees your moves; this version does not replay
-      recordings of other players' matches. Reports and blocks are never announced.</li>
+      recordings of other players' matches. Reports and blocks are never announced. Sharing
+      outside the game: after a match, the “Izazovi prijatelja” (challenge a friend) button makes
+      a picture and a message with the score, your name and your opponent's name and opens the iOS
+      share menu; you send them, to whomever you choose. Your opponent can do the same, so your
+      name and that match's result can leave the game. If you save the picture from that menu, iOS
+      asks whether the app may add pictures to Photos; that permission is add-only and gives the
+      app no access to your photos. A friend invite carries your friend code, a room invite your
+      name and the room code; you send those too. Of all this we receive only a game-statistics
+      note that “Izazovi prijatelja” was tapped.</li>
     <li><strong>Retention:</strong> match moves 90 days; matches and results 13 months; weekly
       leaderboard and paid rewards 8 weeks, unpaid rewards 13 months; daily duel 35 days; reports
-      12 months; an account unused for 13 months is deleted with everything tied to it. Profil →
+      of players 12 months; an account unused for 13 months is
+      deleted with everything tied to it. As long as the account lasts we keep your profile,
+      friends, blocks, challenges, reports of photos, names taken away after reports and the
+      record of a name the server changed because it was taken. A photo lasts until you remove
+      it, until we take it down after reports or for breaking the rules, or until the account is deleted after 13 months
+      without use;
+      after that its file stays until our next photo review (a copy the content delivery network has already cached may still be reachable at the same address for a while after that).
+      Profil →
       “Obriši nalog” (delete account) deletes your account, your photo and everything tied to it at
-      once. You may ask us by e-mail for access to, correction or deletion of your data.</li>
+      once (a copy of the photo the content delivery network has already cached may still be reachable at the same address for a while); in a match against another player your side (moves and result) stays, without your
+      name or account, until the periods above, so that your opponent keeps the match. The account on
+      the server is deleted only when the app is connected to the server. Before deleting, the game asks “Da” (yes) or “Ne” (no). If the text above those buttons
+      mentions only this phone and not the server, tap “Ne”, because nothing would be deleted on the server: fully close the
+      game (swipe it away in the app switcher), start it again while you are online, and only then delete the account. If you are not
+      sure the account was deleted, write to us and give the name you had in the game. You may ask us by e-mail for access to, correction or deletion of your data; the account is anonymous, so tell us your name and rank from Profil and when you last played, so that we can find it. You have the right to complain to your data protection authority (in Serbia: the Commissioner for Information of Public Importance and Personal Data Protection).</li>
     <li><strong>Game statistics (Noqyris).</strong> Separate from the account, the game sends us
       statistics about how it is played, so we can see where players get stuck or stop, what is too
-      hard and what does not work. We (Noqyris) make them. The totals, without the install number, are read by us and by the people who work with us on the game, and we use an AI assistant for this (Anthropic, USA). We do not sell these statistics. <em>What:</em> a random install number the game creates
+      hard and what does not work. We (Noqyris) make them. The totals, without the install number, are read by us and by the people who work with us on the game, and we use an AI assistant for this (Anthropic, USA). Individual events of one install are seen only by us, in a per-player view; the people who work with us and the AI assistant do not get that view. We do not sell these statistics. <em>What:</em> a random install number the game creates
       on your phone (not the advertising identifier, not a device or account ID; the game does not
       give it to Unity LevelPlay); how you play (start and end of play, screens, the kind of
       match and its outcome, the first match's steps, your streak of days, offers to buy in the
       shop and after an ad break (shown, tapped or dismissed; never whether anything was bought), our cards for other Noqyris
       games (shown, tapped), scheduled reminders and whether a reminder opened the game, moving up
-      a rank and a search that found no opponent, ad offers and ad views with revenue per view,
+      a rank, a search that found no opponent and a tap on “Izazovi prijatelja” (never the text
+      or the recipient), ad offers and ad views with revenue per view,
       errors, loading time); the questions about ads, tracking and notifications: that a question
       was asked, where, and the answer standing after it (accepted, declined, closed or left
       unanswered, or that the phone does not allow the question), and your “Dozvoli” (allow)
-      to the statistics question; game version, platform, system version, language and time-zone
-      offset; the country, derived by Cloudflare from your IP address, which we do not store. We
+      to the statistics question; game version and build number, platform, language, time-zone
+      offset, install day and session count; the country: Cloudflare processes your IP address to carry the request and to limit the number of requests; we do not store it, and from the connection we keep only the country and a mark when the request comes from Apple's or Google's network (their robots check apps from there). We
       do not send your name, account ID, opponents, friends, email, phone model, advertising
       identifier or purchases. <em>Legal basis:</em> in the European Economic Area (the EU, Iceland,
-      Liechtenstein, Norway), the United Kingdom and Switzerland, your consent (GDPR Art. 6(1)(a)):
+      Liechtenstein, Norway), the United Kingdom and Switzerland (by the phone's time zone, by the same rule as for ads), your consent (GDPR Art. 6(1)(a)):
       the game asks on the home screen after your first finished match, separately from the ads
       question; until then it sends nothing and writes nothing to the phone, and after “Dozvoli”
       (allow) it also sends what happened earlier in that launch (for example your answer to the
@@ -499,10 +570,11 @@
       longer shown in the per-player view; the daily totals of the last 8 days are recalculated
       without it within one day; older daily totals still include it only as part of a total,
       without the install number; individual events and the deletion mark are deleted
-      automatically after 3 months. If your phone is offline, the game asks again at every later
-      start. Because we do not know who you are, we can find your statistics only through that
-      button; we cannot find or delete them by email. If you are under 16 (15 in Serbia), turn
-      statistics on only with a parent's consent.</li>
+      automatically after 3 months. If the statistics server does not answer then,
+      the game asks again at every later start. Because we do not know who you are, we can find your statistics only through that
+      button; we cannot find or delete them by email. If you are under 16 (15 in Serbia): where
+      the game asks about statistics, allow them only with a parent's consent; where it does not
+      ask, a parent can turn them off in Profil → Podešavanja → “Statistika igre”.</li>
     <li><strong>Ads</strong> are shown by Unity Technologies through Unity LevelPlay (Unity Ads,
       ironSource Exchange). The questions come at the first launch, right after the welcome screen
       (unless the phone already knows you bought “Bez reklama”), and Unity LevelPlay does not start
@@ -526,7 +598,8 @@
       your earlier answer at that launch: then “Prihvatam” does not turn the switch on, and “Odbijam”
       turns it off at the first later launch at which the app can read its own records); and the switch holds outside
       those countries too: while it is off, Unity gets consent false there as well. Unity receives
-      device and app data, ad interactions, diagnostics and, only with permission, the IDFA (<a class="url" href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s player privacy policy</a>).
+      device and app data (including the vendor identifier, IDFV, which iOS gives without
+      tracking permission), ad interactions, diagnostics and, only with permission, the IDFA (<a class="url" href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s player privacy policy</a>).
       Interstitials appear only when leaving a finished match’s results, at most after every
       second match and from the third match on; rewarded ads are opt-in. Profil → Privatnost i
       reklame changes your answer (in the zone) or reports an ad.</li>
@@ -539,6 +612,8 @@
       has used the game, please write to us at support@noqyris.com and we will delete whatever we
       can find. We cannot find game statistics by email; the “Obriši nalog” (delete account) button
       in Profil on the child's phone deletes them.</li>
+    <li><strong>Changes.</strong> When new features change what this page says, we update it before
+      that version reaches you.</li>
   </ul>
 </section>
 
